@@ -1,0 +1,56 @@
+{
+    "path": [
+        {
+            "number": 0,
+            "x": 180,
+            "y": 270,
+            "width": 30,
+            "height": 30
+        },
+        {
+            "number": 1,
+            "x": 480,
+            "y": 270,
+            "width": 30,
+            "height": 30
+        },
+        {
+            "number": 2,
+            "x": 480,
+            "y": 570,
+            "width": 30,
+            "height": 30
+        },
+        {
+            "number": 3,
+            "x": 180,
+            "y": 570,
+            "width": 30,
+            "height": 30
+        },
+        {
+            "number": 4,
+            "x": 180,
+            "y": 300,
+            "width": 30,
+            "height": 30
+        }
+    ],
+    "Waves": {
+        "1": {
+            "Enemies": [
+                "Red", "Red", "Orange", "Orange"
+            ]
+        },
+        "2": {
+            "Enemies": [
+                "Red", "Orange", "Orange", "Orange"
+            ]
+        },
+        "3": {
+            "Enemies": [
+                "Orange", "Orange", "Orange", "Yellow"
+            ]
+        }
+    }
+}
