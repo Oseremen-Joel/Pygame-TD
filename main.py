@@ -7,7 +7,7 @@ from entities.tower_handler import TowerHandler
 from entities.waypoint import Waypoint
 from path.path import Path
 
-FILENAME = "TDS/data/TDS.json"
+FILENAME = "data/TDS.json"
 pygame.init()
 window = pygame.display.set_mode((1000, 700))
 pygame.display.set_caption("Tower Defense")
